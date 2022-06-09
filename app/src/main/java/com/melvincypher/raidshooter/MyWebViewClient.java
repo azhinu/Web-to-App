@@ -1,4 +1,4 @@
-package com.example.app;
+package com.melvincypher.raidshooter;
 
 import android.content.Intent;
 import android.net.Uri;
@@ -13,7 +13,7 @@ class MyWebViewClient extends WebViewClient {
     @Override
     public boolean shouldOverrideUrlLoading(WebView view, String url) {
         // YOUR HOSTNAME
-       String hostname = "example.com";
+       String hostname = "https://www.trexcruz.github.io/Raid-shooter";
        // String hostname = Resources.getSystem().getString(R.string.web_hostname); // Doesnt works
 
         Uri uri = Uri.parse(url);
